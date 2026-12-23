@@ -1,5 +1,7 @@
 # Mizzle
 
+[![A small cloud with a face rains on a small green planet under a rainbow, with villagers, mushroom houses and a snowman around it](docs/screenshot.jpg)](https://mizzle-eight.vercel.app)
+
 You are a small rain cloud on a tiny planet. Rain on turnips, ponds and villagers to finish their errands. Everything is modelled and scored in code.
 
 **Play it:** https://mizzle-eight.vercel.app
